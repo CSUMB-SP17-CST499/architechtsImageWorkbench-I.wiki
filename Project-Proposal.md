@@ -1,3 +1,22 @@
+## Introduction
+
+###Section 1: Project Definition
+
+### Name of the Project
+
+        Architects' Image Workbench - 1
+
+### Members of the team:
+
+    Leader: 
+         <strong>Austin Zielinski </strong>  azielinski@csumb.edu
+
+    Members:
+         <strong> Gabriel Zapata</strong>   gazapata@csumb.edu
+
+         I have worked in the realm of web applications very briefly during my internship, more     specifically with AngularJS in which I received knowledge about MVC dependent technologies, but have never  worked with ReactJS but am excited for the knowledge I will gain on it. I am also very interested in how we will use Amazon’s Rekognization.  
+     
+
 ### Problem
 
 Currently Panafold allows users to create a FOLD(profiles) by uploading an image, adding description, and tags.
