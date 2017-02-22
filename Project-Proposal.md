@@ -1,10 +1,14 @@
-## Introduction
+# Introduction
 
-###Section 1: Project Definition
+##Section 1: Project Definition
 
 ### Name of the Project
 
         Architects' Image Workbench - 1
+
+
+***
+
 
 ### Members of the team:
 
@@ -39,6 +43,10 @@
         tools that were listed for this project but I am looking forward to learning! 
         I am excited to work on this project and learn the most out of it!
 
+
+***
+
+
 ###Project Mission / Motivation
 
     Currently, Panafold enables users to share ideas through Notebooks with each 
@@ -49,12 +57,20 @@
     tedious. Consequently, designers can only share their images with specific 
     designers, which blocks design ideas to flow and inspire all designers. 
 
+
+***
+
+
 ### Project Objective
 
     We will work with our project sponsor, Panafold, to create a fast and intelligent 
     web app by the end of the semester. Our web app will automate tagging to reduce 
     the time designers’ spend doing the process, and implement a searchable database 
     to allow them to share their work and be inspired by others.
+
+
+***
+
 
 ### Project Approach
 
@@ -69,13 +85,15 @@
     we have a good grasp of the technology.
 
 
+***
+
+
 ### Project Goals
 
     The goal for this project is to allow designers to share images as fast and smooth
     as possible. In order to speed the process for designers, tagging will be automated
     using deep learning. This project will also enable designers to share images by 
     creating a searchable database.
-
     
     Metrics
   
@@ -85,19 +103,27 @@
           to the user.
         * In order to measure our success with image tagging, every uploaded image 
           should have at least one tag. 
-        * As soon as the user clicks [enter] (to start searching) the search should take
-          less than 1 second.	
-        * The time for the website to respond to the user’s action should be kept at less
-          than 5 seconds. 
+        * As soon as the user clicks [enter] (to start searching) the search should
+          take less than 1 second.	
+        * The time for the website to respond to the user’s action should be kept at
+          less than 5 seconds. 
         * We will be using analytics or logging to measure our success rate. 
+
+
+***
+
 
 ### Project Deliverables
 
     The main deliverable is a web app where users can upload and share images. A 
     searchable database will be used to store the images and retrieve them, and 
     Rekognition will tag images automatically. We will document our API calls and other
-    information about our project, the documentation will be posted on the team’s github
-    wiki pages. 
+    information about our project, the documentation will be posted on the team’s
+    github wiki pages. 
+
+
+***
+
 
 ### Dependencies / Risks
 
@@ -110,6 +136,10 @@
     * Implement Amazon's Rekognition to the project
         - Lack of familiarity using Rekognition
         - Rekognition might not be able to recognize certain items in the images
+
+
+***
+
 
 ### Project Milestones
 
