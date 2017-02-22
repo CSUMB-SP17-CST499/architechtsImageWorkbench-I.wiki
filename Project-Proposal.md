@@ -22,6 +22,7 @@
 
 
     Members:
+
          Gabriel Zapata  gazapata@csumb.edu
 
         I have worked in the realm of web applications very briefly during my 
