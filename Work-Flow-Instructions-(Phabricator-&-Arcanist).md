@@ -8,7 +8,7 @@ your work.
 
 * Only one branch will be kept in git
 
-##### When starting on a new change
+### When starting on a new change
 
 - Verify that you are currently on master
 
@@ -33,7 +33,7 @@ If you want to be sure you could do so by running
 
 - Once inside the newly created branch, start adding your changes
 
-##### creating a revision
+### creating a revision
 
 - Once done and ready to make a revision on Phabricator,
 
@@ -71,7 +71,7 @@ At this point you will face a text editor with some content as:
 - Add a test plan
     -A test plan is a step by step guidance that the reviewer would follow in order to determine that your code works properly. 
 
-#####NOTE FOR REVIEWER:
+###NOTE FOR REVIEWER:
     - Always try to test code deeply
     - Try to find something that might not work
     - Request changes if necessary
@@ -84,7 +84,7 @@ At this point you will face a text editor with some content as:
     - Subscribers are people that should be notified of a change
     - For now let’s leave it blank
 
-##### Revision Example:
+### Revision Example:
 
 - Here’s an example of how Araceli’s changes could look in this case:
     - FYI: In test plan I mentioned Patch. Patching pretty much copies the code on phabricator to your local machine for test purpose locally. Every diff will have a D#. For example Gabriel’s diff https://imagengine.phacility.com/D3 has a D3. If I wanted to patch Gabriel’s code I would run:
@@ -124,7 +124,7 @@ Diff Example:
 
 Once this diff is ready to go, save and close the text editor. Arcanist will continue and post your review to phabricator. A link will be provided. If you open the browser to the link, You will see your review. Reviewers will be notified via email associated with Phabricator account. 
 
-##### If Reviewer Requests Changes:
+### If Reviewer Requests Changes:
 
 Verify that you are in the same branch
 
@@ -150,7 +150,7 @@ already filled from last diff.
 - Close the text editor
 - Arcanist will continue and update revision on phabricator. 
 
-##### Once Accepted: 
+### Once Accepted: 
 
 You can **land** your changes. Landing means merging your local branch to the local master branch and pushing to master. You may get merge conflict. :)
 
@@ -160,7 +160,7 @@ You can **land** your changes. Landing means merging your local branch to the lo
 
 At this point, arcanist will try to merge your code with your local master. If no merge conflicts occur, it will go ahead and try to merge with server’s master. 
 
-** NOTE ** 
+**NOTE** 
 - Two merge conflicts are possible. :)
 - I would recommend pulling from master while on master branch before landing to avoid possible conflict two times. 
 
