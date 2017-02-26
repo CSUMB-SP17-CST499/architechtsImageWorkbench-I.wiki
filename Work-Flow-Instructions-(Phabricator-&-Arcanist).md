@@ -95,7 +95,7 @@ At this point you will face a text editor with some content as:
         $ git checkout master
         $ git branch -D branchName
 
-- Diff Example: 
+Diff Example: 
 
     --------------------------------------------------------------------
     <<Replace this line with your revision title>
