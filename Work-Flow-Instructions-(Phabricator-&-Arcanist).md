@@ -1,4 +1,3 @@
-# Work flow Instructions(Phabricator & Arcanist)
 
 The following is a set of instructions to be followed when working with arcanist. 
 The symbol '$' suggests for terminal. Anything after the '$' are commands that 
