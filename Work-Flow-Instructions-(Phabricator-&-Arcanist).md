@@ -8,7 +8,9 @@ your work.
 
 * Only one branch will be kept in git
 
-### When starting on a new change
+***
+
+### When Starting On A New Change
 
 - Verify that you are currently on master
 
@@ -33,7 +35,9 @@ If you want to be sure you could do so by running
 
 - Once inside the newly created branch, start adding your changes
 
-### creating a revision
+***
+
+### Creating A Revision
 
 - Once done and ready to make a revision on Phabricator,
 
@@ -84,6 +88,8 @@ At this point you will face a text editor with some content as:
     - Subscribers are people that should be notified of a change
     - For now let’s leave it blank
 
+***
+
 ### Revision Example:
 
 - Here’s an example of how Araceli’s changes could look in this case:
@@ -124,6 +130,8 @@ Diff Example:
 
 Once this diff is ready to go, save and close the text editor. Arcanist will continue and post your review to phabricator. A link will be provided. If you open the browser to the link, You will see your review. Reviewers will be notified via email associated with Phabricator account. 
 
+***
+
 ### If Reviewer Requests Changes:
 
 Verify that you are in the same branch
@@ -149,6 +157,8 @@ Notice that this will open a text editor (most likely nano) with all the fields
 already filled from last diff. 
 - Close the text editor
 - Arcanist will continue and update revision on phabricator. 
+
+***
 
 ### Once Accepted: 
 
